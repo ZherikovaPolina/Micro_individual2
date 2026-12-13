@@ -1,0 +1,8 @@
+*.User
+BUILD.log
+CortexM3/
+codegentemp/
+*.cyfit
+*.rpt
+*.svd
+*_timing.html
